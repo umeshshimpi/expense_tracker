@@ -1,0 +1,23 @@
+# Backend
+backend/__pycache__
+backend/*.pyc
+backend/.env
+
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
